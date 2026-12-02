@@ -1,0 +1,28 @@
+{
+  "name": "dataseeker",
+  "version": "1.0.0",
+  "description": "projeto dataseeker de desenvolvimento de graficos e etc",
+  "license": "ISC",
+  "author": "lorenzo",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test:login": "node --test tests/login.test.cjs tests/pages.test.cjs",
+    "test:login:mysql": "node --env-file=.env --test tests/login-mysql.test.cjs",
+    "test": "node --test tests/login.test.cjs tests/pages.test.cjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-load": "^1.1.16",
+    "express-mysql-session": "^3.0.3",
+    "express-rate-limit": "^8.7.1",
+    "express-session": "^1.19.0",
+    "helmet": "^8.3.0",
+    "mysql2": "^3.24.6",
+    "package": "^1.0.1",
+    "sql": "^0.78.0"
+  }
+}

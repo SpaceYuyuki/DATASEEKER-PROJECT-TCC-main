@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Prévia visual do dashboard individual com editor de relatório integrado.">
+    <title>
+      DataSeeker | Dashboard — prévia Power BI
+    </title>
+    <link rel="icon" href="../assets/logobranca.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/dashboard-pbi.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">
+      Pular para o conteúdo
+    </a>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="i-grid" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        </symbol>
+        <symbol id="i-target" viewBox="0 0 24 24">
+          <path d="M20 10a9 9 0 1 1-6-7M15 8a5 5 0 1 0 2 5M12 12l8-8m-4 0h4v4"/>
+        </symbol>
+        <symbol id="i-folder" viewBox="0 0 24 24">
+          <path d="M3 20V5h7l3 3h8v12Z"/>
+        </symbol>
+        <symbol id="i-data" viewBox="0 0 24 24">
+          <ellipse cx="12" cy="5" rx="8" ry="3"/>
+          <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0M4 8.5c0 4 16 4 16 0"/>
+        </symbol>
+        <symbol id="i-team" viewBox="0 0 24 24">
+          <circle cx="8" cy="6" r="3"/>
+          <circle cx="18" cy="7" r="2.5"/>
+          <path d="M2 21v-5a6 6 0 0 1 12 0v5m3-8a5 5 0 0 1 5 5v3"/>
+        </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+          <circle cx="12" cy="6" r="4"/>
+          <path d="M4 21v-2a8 8 0 0 1 16 0v2Z"/>
+        </symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24">
+          <path d="M21 11a9 9 0 0 1-12 9l-6 2 2-6a9 9 0 1 1 16-5Z"/>
+          <path d="M8 11h.01M12 11h.01M16 11h.01" stroke-width="3"/>
+        </symbol>
+        <symbol id="i-book" viewBox="0 0 24 24">
+          <path d="M12 5v16M12 5C8 2 4 3 2 4v16c3-1 7-1 10 1 3-2 7-2 10-1V4c-2-1-6-2-10 1Z"/>
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24">
+          <circle cx="10" cy="10" r="7"/>
+          <path d="m15 15 6 6"/>
+        </symbol>
+        <symbol id="i-bell" viewBox="0 0 24 24">
+          <path d="M5 10a7 7 0 0 1 14 0c0 6 2 8 2 8H3s2-2 2-8m4 11h6M12 1v2"/>
+        </symbol>
+        <symbol id="i-down" viewBox="0 0 24 24">
+          <path d="m6 9 6 6 6-6"/>
+        </symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24">
+          <path d="M12 3v18M3 12h18"/>
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+          <path d="M4 12h16m-6-6 6 6-6 6"/>
+        </symbol>
+      </defs>
+    </svg>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Menu principal">
+        <a class="brand" href="../../Home1/app/index.html">
+          <img src="../assets/logobranca.png" alt="" width="32" height="44">
+          DataSeeker
+        </a>
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a class="nav-item active" href="index.html" aria-current="location">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-grid"/>
+            </svg>
+            <span>
+              Dashboards
+            </span>
+          </a>
+          <!-- Destinos ainda não desenvolvidos: controles visuais, sem links fictícios. -->
+          <a class="nav-item" href="../../Metas/app/index.html">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-target"/>
+            </svg>
+            <span>
+              Metas
+            </span>
+          </a>
+          <a class="nav-item" href="../../Equipe/app/index.html">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-team"/>
+            </svg>
+            <span>
+              Equipe
+            </span>
+          </a>
+        </nav>
+        <nav class="secondary-nav" aria-label="Conta e suporte">
+          <a class="nav-item" href="../../Perfil/app/index.html">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-user"/>
+            </svg>
+            <span>
+              Perfil
+            </span>
+          </a>
+          <button class="nav-item" type="button" disabled>
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-chat"/>
+            </svg>
+            <span>
+              Contato
+            </span>
+          </button>
+          <button class="nav-item" type="button" disabled>
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-book"/>
+            </svg>
+            <span>
+              Manual
+            </span>
+          </button>
+        </nav>
+      </aside>
+      <div class="workspace">
+        <header class="topbar">
+          <label class="search">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-search"/>
+            </svg>
+            <span class="sr-only">
+              Buscar dashboards, relatórios e projetos
+            </span>
+            <input type="search" placeholder="Buscar dashboards, relatórios, projetos..." disabled>
+          </label>
+          <div class="account-actions">
+            <button class="notification" type="button" aria-label="Notificações" disabled>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-bell"/>
+              </svg>
+            </button>
+            <!-- Identificação ilustrativa da referência; substituir pelos dados da sessão. -->
+            <button class="account" type="button" disabled>
+              <span class="avatar" aria-hidden="true">
+                K
+              </span>
+              <span class="account-copy">
+                <strong>
+                  Olá, Kaique!
+                </strong>
+                <span>
+                  Empresa Exemplo
+                </span>
+              </span>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-down"/>
+              </svg>
+            </button>
+          </div>
+        </header>
+        <main id="conteudo" class="dashboard-detail">
+          <header class="detail-heading">
+            <div>
+              <a class="detail-back" href="index.html">
+                ← Voltar aos dashboards
+              </a>
+              <p class="eyebrow">
+                DASHBOARDS / PRÉVIA
+              </p>
+              <h1 id="dashboard-title">
+                Visão geral da empresa
+              </h1>
+              <div class="source-meta">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-folder"/>
+                </svg>
+                <span id="source-name">
+                  empresa.xlsx (exemplo)
+                </span>
+                <span class="draft-badge">
+                  Demonstração
+                </span>
+              </div>
+            </div>
+            <div class="detail-actions">
+              <button id="toggle-report-view" class="detail-button" type="button" aria-pressed="false" disabled>
+                Visualizar
+              </button>
+              <button class="button" type="button" disabled aria-describedby="integration-note">
+                Salvar dashboard
+              </button>
+            </div>
+          </header>
+          <p class="integration-note" id="integration-note">
+            Prévia visual da futura integração com Power BI. Os gráficos são exemplos fixos; o arquivo selecionado não é lido ou enviado. Salvar ainda não está disponível.
+          </p>
+          <section class="bi-frame" aria-labelledby="editor-title">
+            <div class="editor-heading">
+              <h2 id="editor-title">
+                Editor do relatório
+              </h2>
+              <span>
+                Modelo visual • dados de exemplo
+              </span>
+            </div>
+            <div id="powerbi-container">
+              <div class="bi-toolbar" aria-label="Ferramentas ilustrativas">
+                <button type="button" disabled>
+                  Arquivo
+                </button>
+                <button type="button" disabled>
+                  Inserir
+                </button>
+                <span class="tool-hint">
+                  Modelo do editor integrado
+                </span>
+              </div>
+              <div class="bi-layout">
+                <div class="report-canvas">
+                  <div class="report-heading">
+                    <h2>
+                      Resumo da empresa
+                    </h2>
+                    <span class="period-label">
+                      Janeiro a junho • exemplo
+                    </span>
+                  </div>
+                  <div class="report-kpis">
+                    <article class="report-kpi">
+                      <h3>
+                        Receita total
+                      </h3>
+                      <strong>
+                        R$ 248 mil
+                      </strong>
+                    </article>
+                    <article class="report-kpi">
+                      <h3>
+                        Despesas
+                      </h3>
+                      <strong>
+                        R$ 172 mil
+                      </strong>
+                    </article>
+                    <article class="report-kpi">
+                      <h3>
+                        Resultado
+                      </h3>
+                      <strong>
+                        R$ 76 mil
+                      </strong>
+                    </article>
+                  </div>
+                  <div class="report-charts">
+                    <section class="report-chart">
+                      <h3>
+                        Receitas e despesas por mês
+                      </h3>
+                      <p class="chart-unit">
+                        Valores em R$ mil
+                      </p>
+                      <div class="monthly-chart" role="img" aria-label="Receitas de janeiro a junho: 32, 38, 40, 42, 46 e 50 mil reais. Despesas: 22, 25, 28, 30, 32 e 35 mil reais.">
+                        <div class="month-group">
+                          <div class="month-bars">
+                            <div class="chart-bar revenue" style="--bar:53.333333333333336%">
+                              <span>
+                                32
+                              </span>
+                            </div>
+                            <div class="chart-bar expense" style="--bar:36.666666666666664%">
+                              <span>
+                                22
+                              </span>
+                            </div>
+                          </div>
+                          <span>
+                            Jan
+                          </span>
+                        </div>
+                        <div class="month-group">
+                          <div class="month-bars">
+                            <div class="chart-bar revenue" style="--bar:63.33333333333333%">
+                              <span>
+                                38
+                              </span>
+                            </div>
+                            <div class="chart-bar expense" style="--bar:41.66666666666667%">
+                              <span>
+                                25
+                              </span>
+                            </div>
+                          </div>
+                          <span>
+                            Fev
+                          </span>
+                        </div>
+                        <div class="month-group">
+                          <div class="month-bars">
+                            <div class="chart-bar revenue" style="--bar:66.66666666666666%">
+                              <span>
+                                40
+                              </span>
+                            </div>
+                            <div class="chart-bar expense" style="--bar:46.666666666666664%">
+                              <span>
+                                28
+                              </span>
+                            </div>
+                          </div>
+                          <span>
+                            Mar
+                          </span>
+                        </div>
+                        <div class="month-group">
+                          <div class="month-bars">
+                            <div class="chart-bar revenue" style="--bar:70%">
+                              <span>
+                                42
+                              </span>
+                            </div>
+                            <div class="chart-bar expense" style="--bar:50%">
+                              <span>
+                                30
+                              </span>
+                            </div>
+                          </div>
+                          <span>
+                            Abr
+                          </span>
+                        </div>
+                        <div class="month-group">
+                          <div class="month-bars">
+                            <div class="chart-bar revenue" style="--bar:76.66666666666667%">
+                              <span>
+                                46
+                              </span>
+                            </div>
+                            <div class="chart-bar expense" style="--bar:53.333333333333336%">
+                              <span>
+                                32
+                              </span>
+                            </div>
+                          </div>
+                          <span>
+                            Mai
+                          </span>
+                        </div>
+                        <div class="month-group">
+                          <div class="month-bars">
+                            <div class="chart-bar revenue" style="--bar:83.33333333333334%">
+                              <span>
+                                50
+                              </span>
+                            </div>
+                            <div class="chart-bar expense" style="--bar:58.333333333333336%">
+                              <span>
+                                35
+                              </span>
+                            </div>
+                          </div>
+                          <span>
+                            Jun
+                          </span>
+                        </div>
+                      </div>
+                      <div class="chart-legend">
+                        <span>
+                          <i class="revenue">
+                          </i>
+                          Receita
+                        </span>
+                        <span>
+                          <i class="expense">
+                          </i>
+                          Despesa
+                        </span>
+                      </div>
+                    </section>
+                    <section class="report-chart">
+                      <h3>
+                        Atendimentos por área
+                      </h3>
+                      <p class="chart-unit">
+                        Quantidade de atendimentos
+                      </p>
+                      <div class="service-chart">
+                        <div class="service-row">
+                          <span>
+                            Comercial
+                          </span>
+                          <div class="service-track">
+                            <div style="--bar:100%">
+                            </div>
+                          </div>
+                          <strong>
+                            320
+                          </strong>
+                        </div>
+                        <div class="service-row">
+                          <span>
+                            Suporte
+                          </span>
+                          <div class="service-track">
+                            <div style="--bar:75%">
+                            </div>
+                          </div>
+                          <strong>
+                            240
+                          </strong>
+                        </div>
+                        <div class="service-row">
+                          <span>
+                            Financeiro
+                          </span>
+                          <div class="service-track">
+                            <div style="--bar:43.75%">
+                            </div>
+                          </div>
+                          <strong>
+                            140
+                          </strong>
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </div>
+                <aside class="bi-tools" aria-label="Ferramentas ilustrativas do Power BI">
+                  <section>
+                    <h3>
+                      Visualizações
+                    </h3>
+                    <div class="visual-types">
+                      <button type="button" disabled aria-label="Tabela — exemplo visual">
+                        <svg class="icon" aria-hidden="true">
+                          <use href="#i-grid"/>
+                        </svg>
+                        <span>
+                          Tabela
+                        </span>
+                      </button>
+                      <button type="button" disabled aria-label="Cartão — exemplo visual">
+                        <svg class="icon" aria-hidden="true">
+                          <use href="#i-data"/>
+                        </svg>
+                        <span>
+                          Cartão
+                        </span>
+                      </button>
+                      <button type="button" disabled aria-label="Gráfico — exemplo visual">
+                        <svg class="icon" aria-hidden="true">
+                          <use href="#i-target"/>
+                        </svg>
+                        <span>
+                          Gráfico
+                        </span>
+                      </button>
+                      <button type="button" disabled aria-label="Matriz — exemplo visual">
+                        <svg class="icon" aria-hidden="true">
+                          <use href="#i-folder"/>
+                        </svg>
+                        <span>
+                          Matriz
+                        </span>
+                      </button>
+                    </div>
+                    <p class="tool-label">
+                      Eixo X
+                    </p>
+                    <div class="field-well">
+                      Mês
+                    </div>
+                    <p class="tool-label">
+                      Valores
+                    </p>
+                    <div class="field-well">
+                      Receita
+                    </div>
+                    <div class="field-well">
+                      Despesa
+                    </div>
+                  </section>
+                  <section>
+                    <h3>
+                      Dados
+                    </h3>
+                    <p class="tool-label">
+                      Financeiro
+                    </p>
+                    <ul class="data-fields">
+                      <li>
+                        Mês
+                      </li>
+                      <li>
+                        Receita
+                      </li>
+                      <li>
+                        Despesa
+                      </li>
+                    </ul>
+                    <p class="tool-label">
+                      Atendimento
+                    </p>
+                    <ul class="data-fields">
+                      <li>
+                        Área
+                      </li>
+                      <li>
+                        Quantidade
+                      </li>
+                    </ul>
+                  </section>
+                  <section>
+                    <h3>
+                      Filtros
+                    </h3>
+                    <div class="field-well">
+                      Período: janeiro a junho
+                    </div>
+                    <p class="tool-hint">
+                      Controles ilustrativos
+                    </p>
+                  </section>
+                </aside>
+              </div>
+              <div class="report-tabs">
+                <span class="report-tab" aria-current="page">
+                  Visão geral
+                </span>
+                <button type="button" disabled aria-label="Adicionar página — indisponível">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-plus"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,71 @@
+<aside class="sidebar" aria-label="Menu principal">
+        <a class="brand" href="/">
+          <img src="../../../assets/logobranca.png" alt="" width="32" height="44">
+          DataSeeker
+        </a>
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a
+  class="nav-item<%= pagina === 'dashboard' ? ' active' : '' %>"
+  href="/dashboard"
+  aria-current="<%= pagina === 'dashboard' ? 'page' : 'false' %>"
+>
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-grid"/>
+            </svg>
+            <span>
+              Dashboards
+            </span>
+          </a>
+          <!-- Destinos ainda não desenvolvidos: controles visuais, sem links fictícios. -->
+         <a
+  class="nav-item<%= pagina === 'metas' ? ' active' : '' %>"
+  href="/metas"
+  aria-current="<%= pagina === 'metas' ? 'page' : 'false' %>"
+>
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-target"/>
+            </svg>
+            <span>
+              Metas
+            </span>
+          </a>
+          <a
+  class="nav-item<%= pagina === 'equipe' ? ' active' : '' %>"
+  href="/equipe"
+  aria-current="<%= pagina === 'equipe' ? 'page' : 'false' %>"
+>
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-team"/>
+            </svg>
+            <span>
+              Equipe
+            </span>
+          </a>
+        </nav>
+        <nav class="secondary-nav" aria-label="Conta e suporte">
+          <a class="nav-item" href="/perfil"> 
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-user"/>
+            </svg>
+            <span>
+              Perfil
+            </span>
+          </a>
+          <a class="nav-item" href="/app/views/projetos/contato.html">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-chat"/>
+            </svg>
+            <span>
+              Contato
+            </span>
+          </a>
+          <button class="nav-item" type="button" disabled>
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-book"/>
+            </svg>
+            <span>
+              Manual
+            </span>
+          </button>
+        </nav>
+      </aside>

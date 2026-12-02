@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      Login | DataSeeker
+    </title>
+    <link rel="icon" href="../../Cadastro/assets/logobranca.png">
+    <link rel="stylesheet" href="../../Cadastro/style/style.css">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="login.js" defer>
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">
+      Pular para o conteúdo
+    </a>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="../../Home1/app/index.html" aria-label="DataSeeker — voltar à página inicial">
+          <img src="../../Cadastro/assets/logobranca.png" alt="" width="36" height="44">
+          <span>
+            DataSeeker
+          </span>
+        </a>
+      </header>
+      <main id="conteudo">
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              Login
+            </p>
+            <h1 id="page-title">
+              Bem-vindo
+              <br>
+              <span>
+                de volta.
+              </span>
+            </h1>
+            <p>
+              Acesse sua conta e continue acompanhando seus dados.
+            </p>
+          </div>
+          <p class="hero-note">
+            Seus
+            <br>
+            dados
+            <br>
+            seu
+            <br>
+            progresso
+            <br>
+            em ação.
+          </p>
+        </section>
+        <section class="card login-card" aria-labelledby="form-title">
+          <div class="card-heading">
+            <span class="icon-box">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="10" width="14" height="11" rx="2"/>
+                <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+              </svg>
+            </span>
+            <div>
+              <h2 id="form-title">
+                Acesse sua conta
+              </h2>
+              <p>
+                Informe seu login e sua senha.
+              </p>
+            </div>
+          </div>
+          <form id="login-form" aria-describedby="demo-notice">
+            <div class="field">
+              <label for="login">
+                Login
+              </label>
+              <input id="login" type="text" placeholder="Digite seu login" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+            </div>
+            <div class="field">
+              <label for="senha">
+                Senha
+              </label>
+              <div class="password-field">
+                <input id="senha" type="password" placeholder="Digite sua senha" autocomplete="current-password" required>
+                <button class="reveal" id="mostrar-senha" type="button" aria-label="Mostrar senha" aria-controls="senha" aria-pressed="false" disabled>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <button class="button login-submit" type="submit" disabled>
+              Entrar
+            </button>
+            <p class="login-status" id="login-status" role="status" aria-live="polite">
+            </p>
+          </form>
+          <p class="signup-link">
+            Ainda não tem uma conta?
+            <a href="../../Cadastro/app/index.html">
+              Cadastre-se
+            </a>
+          </p>
+          <div class="demo-access">
+            <p id="demo-notice">
+              Acesso em demonstração. O login ainda não está disponível.
+            </p>
+            <a class="demo-link" href="../../Dashboard/app/index.html">
+              Acessar Dashboard (demo)
+              <span aria-hidden="true">
+                →
+              </span>
+            </a>
+          </div>
+          <noscript>
+            <p class="login-status">
+              Ative o JavaScript para testar as interações. O acesso demo continua disponível.
+            </p>
+          </noscript>
+        </section>
+      </main>
+      <footer>
+        <a class="brand footer-brand" href="../../Home1/app/index.html" aria-label="DataSeeker — voltar à página inicial">
+          <img src="../../Cadastro/assets/logobranca.png" alt="" width="29" height="37">
+          <span>
+            DataSeeker
+            <small>
+              Transformando dados em conhecimento.
+            </small>
+          </span>
+        </a>
+      </footer>
+    </div>
+  </body>
+</html>

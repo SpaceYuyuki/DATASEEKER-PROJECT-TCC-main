@@ -1,0 +1,8 @@
+Aqui é aonde vão ficar cada pasta com os seus respectivos sistemas. Por exemplo, a tela inicial vai ser tipo:
+
+TELA INICIAL
+ - style
+ - script (Ou a gente fragmenta como se fosse node)
+ - assets 
+
+e assim por diante com cada pagina que vai ter no protótipo a principio. 

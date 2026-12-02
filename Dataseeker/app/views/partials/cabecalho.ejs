@@ -1,0 +1,63 @@
+<% const tipoBusca = typeof busca === 'undefined' ? 'dashboards' : busca; %>
+<header class="topbar">
+          <div class="busca-dashboard">
+            <label class="search">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-search"/>
+              </svg>
+             <span class="sr-only">
+              Buscar <%= tipoBusca %>
+             </span>
+              <input
+                type="search"
+                placeholder="Buscar <%= tipoBusca %>..."
+                maxlength="100"
+                autocomplete="off"
+                aria-controls="busca-resultados"
+                data-busca-dashboard
+                data-busca-tipo="<%= tipoBusca %>"
+                >
+            </label>
+            <div class="busca-resultados" id="busca-resultados" role="status" aria-live="polite" hidden>
+            </div>
+          </div>
+          <div class="account-actions">
+            <button class="theme-button" type="button" data-theme-toggle aria-label="Ativar tema claro" aria-pressed="false">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/>
+              </svg>
+            </button>
+
+            <!-- Identificação preenchida pela sessão autenticada. -->
+            <button class="account" type="button" aria-label="Contas da sessão" aria-expanded="false" aria-controls="account-panel">
+              <span class="avatar" aria-hidden="true">
+              </span>
+              <span class="account-copy">
+                <strong>
+                  <%= nome %>
+                </strong>
+                <span>
+                  
+                </span>
+              </span>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-down"/>
+              </svg>
+            </button>
+            <section class="account-panel" id="account-panel" aria-labelledby="account-title" hidden>
+              <h2 id="account-title">
+                Contas nesta sessão
+              </h2>
+              <div data-account-list>
+              </div>
+              <a href="/Website/Pages/Login/app/index.html?adicionar=1">
+                Adicionar uma conta
+              </a>
+              <button type="button" data-logout title="Encerrar a sessão de todas as contas">
+                Sair
+              </button>
+              <span class="session-feedback" data-session-status role="status">
+              </span>
+            </section>
+          </div>
+        </header>

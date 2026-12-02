@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Seus dashboards e relatórios no DataSeeker.">
+    <title>
+      DataSeeker | Dashboards
+    </title>
+    <link rel="icon" href="../assets/logobranca.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/criar-dashboard.css">
+    <script src="criar-dashboard.js" defer>
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">
+      Pular para o conteúdo
+    </a>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="i-grid" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        </symbol>
+        <symbol id="i-target" viewBox="0 0 24 24">
+          <path d="M20 10a9 9 0 1 1-6-7M15 8a5 5 0 1 0 2 5M12 12l8-8m-4 0h4v4"/>
+        </symbol>
+        <symbol id="i-folder" viewBox="0 0 24 24">
+          <path d="M3 20V5h7l3 3h8v12Z"/>
+        </symbol>
+        <symbol id="i-data" viewBox="0 0 24 24">
+          <ellipse cx="12" cy="5" rx="8" ry="3"/>
+          <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0M4 8.5c0 4 16 4 16 0"/>
+        </symbol>
+        <symbol id="i-team" viewBox="0 0 24 24">
+          <circle cx="8" cy="6" r="3"/>
+          <circle cx="18" cy="7" r="2.5"/>
+          <path d="M2 21v-5a6 6 0 0 1 12 0v5m3-8a5 5 0 0 1 5 5v3"/>
+        </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+          <circle cx="12" cy="6" r="4"/>
+          <path d="M4 21v-2a8 8 0 0 1 16 0v2Z"/>
+        </symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24">
+          <path d="M21 11a9 9 0 0 1-12 9l-6 2 2-6a9 9 0 1 1 16-5Z"/>
+          <path d="M8 11h.01M12 11h.01M16 11h.01" stroke-width="3"/>
+        </symbol>
+        <symbol id="i-book" viewBox="0 0 24 24">
+          <path d="M12 5v16M12 5C8 2 4 3 2 4v16c3-1 7-1 10 1 3-2 7-2 10-1V4c-2-1-6-2-10 1Z"/>
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24">
+          <circle cx="10" cy="10" r="7"/>
+          <path d="m15 15 6 6"/>
+        </symbol>
+        <symbol id="i-bell" viewBox="0 0 24 24">
+          <path d="M5 10a7 7 0 0 1 14 0c0 6 2 8 2 8H3s2-2 2-8m4 11h6M12 1v2"/>
+        </symbol>
+        <symbol id="i-down" viewBox="0 0 24 24">
+          <path d="m6 9 6 6 6-6"/>
+        </symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24">
+          <path d="M12 3v18M3 12h18"/>
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+          <path d="M4 12h16m-6-6 6 6-6 6"/>
+        </symbol>
+      </defs>
+    </svg>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Menu principal">
+        <a class="brand" href="../../Home1/app/index.html">
+          <img src="../assets/logobranca.png" alt="" width="32" height="44">
+          DataSeeker
+        </a>
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a class="nav-item active" href="index.html" aria-current="page">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-grid"/>
+            </svg>
+            <span>
+              Dashboards
+            </span>
+          </a>
+          <!-- Destinos ainda não desenvolvidos: controles visuais, sem links fictícios. -->
+          <a class="nav-item" href="../../Metas/app/index.html">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-target"/>
+            </svg>
+            <span>
+              Metas
+            </span>
+          </a>
+          <a class="nav-item" href="../../Equipe/app/index.html">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-team"/>
+            </svg>
+            <span>
+              Equipe
+            </span>
+          </a>
+        </nav>
+        <nav class="secondary-nav" aria-label="Conta e suporte">
+          <a class="nav-item" href="../../Perfil/app/index.html">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-user"/>
+            </svg>
+            <span>
+              Perfil
+            </span>
+          </a>
+          <button class="nav-item" type="button" disabled>
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-chat"/>
+            </svg>
+            <span>
+              Contato
+            </span>
+          </button>
+          <button class="nav-item" type="button" disabled>
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-book"/>
+            </svg>
+            <span>
+              Manual
+            </span>
+          </button>
+        </nav>
+      </aside>
+      <div class="workspace">
+        <header class="topbar">
+          <label class="search">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-search"/>
+            </svg>
+            <span class="sr-only">
+              Buscar dashboards, relatórios e projetos
+            </span>
+            <input type="search" placeholder="Buscar dashboards, relatórios, projetos..." disabled>
+          </label>
+          <div class="account-actions">
+            <button class="notification" type="button" aria-label="Notificações" disabled>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-bell"/>
+              </svg>
+            </button>
+            <!-- Identificação ilustrativa da referência; substituir pelos dados da sessão. -->
+            <button class="account" type="button" disabled>
+              <span class="avatar" aria-hidden="true">
+                K
+              </span>
+              <span class="account-copy">
+                <strong>
+                  Olá, Kaique!
+                </strong>
+                <span>
+                  Empresa Exemplo
+                </span>
+              </span>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-down"/>
+              </svg>
+            </button>
+          </div>
+        </header>
+        <main id="conteudo">
+          <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-art" aria-hidden="true">
+            </div>
+            <div class="hero-copy">
+              <p class="eyebrow">
+                Dados. Relatórios. Dashboards.
+              </p>
+              <h1 id="hero-title">
+                Acesse seus
+                <br>
+                <span>
+                  dashboards
+                </span>
+              </h1>
+              <p class="hero-description">
+                Visualize, gerencie e crie dashboards personalizados
+                <br class="desktop-break">
+                com base nos seus relatórios.
+              </p>
+            </div>
+          </section>
+          <section class="dashboards" aria-labelledby="dashboards-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow section-label">
+                  Dashboards
+                </p>
+                <h2 id="dashboards-title">
+                  Acesse seus dashboards
+                </h2>
+                <p class="section-description">
+                  Visualize, gerencie e crie dashboards a partir dos seus relatórios.
+                </p>
+              </div>
+              <button class="button" type="button" data-open-dashboard-dialog aria-haspopup="dialog" aria-controls="create-dashboard-dialog" disabled>
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-plus"/>
+                </svg>
+                Criar novo dashboard
+              </button>
+            </div>
+            <div class="dashboard-grid">
+              <article class="empty-card">
+                <div class="empty-illustration" aria-hidden="true">
+                  <div class="mini-window">
+                    <div class="window-dots">
+                      <i>
+                      </i>
+                      <i>
+                      </i>
+                      <i>
+                      </i>
+                    </div>
+                    <div class="window-lines">
+                      <i>
+                      </i>
+                      <i>
+                      </i>
+                      <i>
+                      </i>
+                    </div>
+                  </div>
+                  <span class="plus-badge">
+                    <svg class="icon">
+                      <use href="#i-plus"/>
+                    </svg>
+                  </span>
+                  <span class="rays">
+                  </span>
+                </div>
+                <h3>
+                  Você ainda não tem nenhum
+                  <br class="desktop-break">
+                  dashboard criado.
+                </h3>
+                <p>
+                  Crie o seu primeiro!
+                </p>
+                <button class="button button-outline" type="button" data-open-dashboard-dialog aria-haspopup="dialog" aria-controls="create-dashboard-dialog" disabled>
+                  Criar meu primeiro dashboard
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow"/>
+                  </svg>
+                </button>
+              </article>
+              <div class="placeholder-card" aria-hidden="true">
+                <div class="mini-window">
+                  <div class="window-dots">
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                  </div>
+                  <div class="window-lines">
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                  </div>
+                </div>
+                <span class="placeholder-line">
+                </span>
+                <span class="placeholder-line short">
+                </span>
+              </div>
+              <div class="placeholder-card" aria-hidden="true">
+                <div class="mini-window">
+                  <div class="window-dots">
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                  </div>
+                  <div class="window-lines">
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                  </div>
+                </div>
+                <span class="placeholder-line">
+                </span>
+                <span class="placeholder-line short">
+                </span>
+              </div>
+              <div class="placeholder-card" aria-hidden="true">
+                <div class="mini-window">
+                  <div class="window-dots">
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                  </div>
+                  <div class="window-lines">
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                    <i>
+                    </i>
+                  </div>
+                </div>
+                <span class="placeholder-line">
+                </span>
+                <span class="placeholder-line short">
+                </span>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <dialog class="create-dashboard-dialog" id="create-dashboard-dialog" aria-labelledby="create-dashboard-title" aria-describedby="create-dashboard-description">
+      <div class="create-dashboard-content">
+        <button class="create-dashboard-close" type="button" data-close-dashboard-dialog aria-label="Fechar criação de dashboard">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18"/>
+          </svg>
+        </button>
+        <h2 id="create-dashboard-title">
+          Criar novo dashboard
+        </h2>
+        <p class="create-dashboard-description" id="create-dashboard-description">
+          Dê um nome ao dashboard e envie os dados que serão usados para gerar sua visualização.
+        </p>
+        <div class="dashboard-name-field">
+          <label for="dashboard-name">
+            Nome do dashboard
+          </label>
+          <input id="dashboard-name" name="dashboardName" type="text" placeholder="Ex.: Desempenho de Vendas" autocomplete="off" autofocus>
+        </div>
+        <div class="dashboard-source-field">
+          <p class="dashboard-field-label" id="dashboard-source-label">
+            Fonte de dados
+          </p>
+          <div class="dashboard-dropzone" id="dashboard-dropzone" role="group" aria-labelledby="dashboard-source-label">
+            <svg class="upload-illustration" viewBox="0 0 56 64" fill="none" aria-hidden="true">
+              <path d="M11 3h22l14 15v40a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/>
+              <path d="M33 3v15h14M28 51V33m-8 8 8-8 8 8"/>
+            </svg>
+            <p class="dashboard-drop-title">
+              Arraste seu arquivo aqui
+            </p>
+            <span class="dashboard-upload-divider" aria-hidden="true">
+              ou
+            </span>
+            <label class="dashboard-file-picker">
+              <span>
+                Selecionar do computador
+              </span>
+              <input class="dashboard-file-input" id="dashboard-file" type="file" accept=".xlsx,.xls,.csv" aria-label="Selecionar do computador" aria-describedby="dashboard-file-formats">
+            </label>
+            <p class="dashboard-file-formats" id="dashboard-file-formats">
+              Formatos aceitos: Excel (.xlsx, .xls) e CSV
+            </p>
+          </div>
+          <p class="dashboard-file-error" id="dashboard-file-error" role="alert" hidden>
+          </p>
+          <div class="dashboard-selected-file" id="dashboard-selected-file" hidden>
+            <div>
+              <span class="dashboard-selected-label">
+                Arquivo selecionado
+              </span>
+              <strong id="dashboard-file-name">
+              </strong>
+            </div>
+            <button class="dashboard-remove-file" type="button" id="dashboard-remove-file">
+              Remover
+            </button>
+          </div>
+        </div>
+        <div class="dashboard-data-preview" role="status" aria-live="polite">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="2" width="18" height="20" rx="2"/>
+            <path d="M7 7h10M7 12h10M7 17h7"/>
+          </svg>
+          <p id="dashboard-preview-message">
+            Após o envio, uma prévia dos dados será exibida aqui.
+          </p>
+        </div>
+        <a class="dashboard-file-picker" href="dashboard-pbi.html">
+          Visualizar exemplo
+        </a>
+        <div class="create-dashboard-actions">
+          <button class="dashboard-cancel" type="button" data-close-dashboard-dialog>
+            Cancelar
+          </button>
+          <!-- Geração depende da leitura da fonte e da integração ainda não implementadas. -->
+          <button class="button" type="button" disabled>
+            Criar dashboard
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-arrow"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+  </body>
+</html>
+

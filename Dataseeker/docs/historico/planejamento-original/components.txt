@@ -1,0 +1,1 @@
+Aqui vão ficar os componentes base do site. Mensagens de erro, pop-ups, até configurações globais de página vão ser integrados aqui. 

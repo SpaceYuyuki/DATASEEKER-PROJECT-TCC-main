@@ -1,0 +1,9 @@
+Controllers é aonde rola a identificação do ID de usuário e sua respectiva verificação para acessar certas paginas e funções do site.
+
+O planejamento para cada acesso está assim:
+
+0 = Não logado
+1 = Logado (user comum)
+2 = Logado (User empresarial)
+3 = Lider de Equipe (User empresarial líder de empresa)
+4 = Administrador do Site 

@@ -1,0 +1,2 @@
+Aqui é aonde vai ficar os bancos de dados do dataseeker em sua base. 
+To com uma ideia de criar uma pasta separada para o banco de dados base do site (os que já vem pronto do site) e uma pasta para os bancos de dados que vão ser integrados por um usuário. 

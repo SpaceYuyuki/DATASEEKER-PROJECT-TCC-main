@@ -1,0 +1,78 @@
+.session-feedback {
+  font-size: 12px;
+  max-width: 250px;
+}
+.account-actions {
+  flex-wrap: wrap;
+}
+.account-copy strong {
+  overflow-wrap: anywhere;
+}
+.auth-status {
+  color: #6520a0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.account-actions {
+  position: relative;
+}
+.account {
+  cursor: pointer;
+}
+.account-panel {
+  position: absolute;
+  z-index: 20;
+  inset-inline-end: 0;
+  top: calc(100% + 8px);
+  width: min(320px, calc(100vw - 32px));
+  max-height: min(65vh, 460px);
+  overflow: auto;
+  padding: 16px;
+  background: #20162e;
+  color: #fff;
+  border: 1px solid #8056aa;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px #0006;
+}
+.account-panel h2 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+}
+.account-panel [data-account-list] > *,
+.account-panel > a,
+.account-panel > button {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.account-panel [data-account-list] {
+  padding-bottom: 8px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #614579;
+}
+.account-panel [data-account-list] > div {
+  background: #372547;
+}
+.account-panel span,
+.account-panel small {
+  color: #ddcce9;
+}
+.account-panel button,
+.account-panel a {
+  cursor: pointer;
+}
+.account-panel button:hover,
+.account-panel a:hover,
+.account-panel :focus-visible {
+  background: #483159;
+}

@@ -1,0 +1,98 @@
+/* A base visual e os assets são compartilhados com Cadastro. */
+.login-card {
+  max-width: 520px;
+  margin: 0 auto 12px;
+  padding: 28px 32px;
+}
+
+#login-form {
+  display: grid;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.login-card .field input {
+  min-height: 46px;
+  font-size: 16px;
+}
+
+.login-card .field label {
+  font-size: 13px;
+}
+
+.login-card .password-field input {
+  padding-right: 50px;
+}
+
+.login-card .reveal {
+  width: 46px;
+}
+
+.login-card .reveal:hover,
+.login-card .reveal[aria-pressed="true"] {
+  background: #eee5ff;
+  color: #7026ff;
+}
+
+.login-submit {
+  width: 100%;
+  margin-top: 2px;
+}
+
+.login-status {
+  margin: 0;
+  color: #58558b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.login-status:empty {
+  display: none;
+}
+
+.signup-link {
+  margin: 22px 0;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #58558b;
+}
+
+.signup-link a,
+.demo-link {
+  color: #6520d9;
+  font-weight: 600;
+}
+
+.signup-link a:hover,
+.demo-link:hover {
+  text-decoration: underline;
+}
+
+.demo-access {
+  border-top: 1px solid #e1ddf3;
+  padding-top: 18px;
+  text-align: center;
+}
+
+.demo-access p {
+  margin: 0 0 8px;
+  color: #58558b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.demo-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 44px;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 24px 18px;
+  }
+}

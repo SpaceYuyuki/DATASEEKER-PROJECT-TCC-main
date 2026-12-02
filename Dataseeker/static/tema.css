@@ -1,0 +1,276 @@
+/* Tema compartilhado. Carregar por último; o CSS original preserva o modo escuro. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f3fb;
+  --text: #20162f;
+  --muted: #554d68;
+  --line: #dcd5e9;
+  --purple: #7530c5;
+  --surface: #fff;
+  --theme-tint: #eee7f8;
+}
+
+.theme-button {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.theme-button:hover {
+  border-color: var(--purple);
+}
+
+.theme-button:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: 3px;
+}
+
+/* Estrutura, navegação e marca. */
+[data-theme="light"] .workspace {
+  background: var(--bg);
+}
+
+[data-theme="light"] :is(.sidebar, .topbar) {
+  background: linear-gradient(125deg, #fff, #f0eafa);
+  border-color: var(--line);
+}
+
+[data-theme="light"] :is(.nav-item, .nav-item .icon, .search, .account-copy > span) {
+  color: var(--muted);
+  border-color: var(--line);
+}
+
+[data-theme="light"] :is(.nav-item.active, a.nav-item:hover, .account-panel [data-account-list] > div) {
+  background: var(--theme-tint);
+  color: var(--purple);
+}
+
+[data-theme="light"] :is(.search, .account-panel, .busca-resultados) {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--line);
+}
+
+[data-theme="light"] :is(.account-panel, .busca-resultados) {
+  box-shadow: 0 12px 30px #20162f1a;
+}
+
+[data-theme="light"] :is(.account-panel span, .account-panel small) {
+  color: var(--muted);
+}
+
+[data-theme="light"] .account-panel [data-account-list] {
+  border-color: var(--line);
+}
+
+[data-theme="light"] :is(.account-panel button:hover, .account-panel a:hover, .account-panel :focus-visible) {
+  background: var(--theme-tint);
+}
+
+[data-theme="light"] .search input::placeholder,
+[data-theme="light"] .dashboard-name-field input::placeholder {
+  color: var(--muted);
+}
+
+/* O banner fotográfico interno mantém o contraste sobre a imagem escura. */
+[data-theme="light"] .workspace .hero {
+  color: #f5f5fb;
+}
+
+[data-theme="light"] :is(.avatar, .profile-avatar, .art-avatar) {
+  color: #fff;
+}
+
+/* Cards, painéis, campos e janelas das telas internas. */
+[data-theme="light"] :is(
+  .empty-card, .placeholder-card, .summary-card, .summary-card.completed,
+  .goal-row, .goals-empty, .team-card, .overview-panel,
+  .profile-panel, .participation-card, .contact-card,
+  .goal-dialog, .create-dashboard-dialog, .bi-frame, .report-kpi, .report-chart
+) {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--text);
+  box-shadow: none;
+}
+
+[data-theme="light"] :is(.empty-card, .goal-dialog, .create-dashboard-dialog) {
+  border-color: var(--purple);
+}
+
+[data-theme="light"] .summary-card {
+  border-color: var(--tone);
+}
+
+[data-theme="light"] .summary-card.completed {
+  --tone: #537566;
+  border-color: var(--line);
+}
+
+[data-theme="light"] .purple {
+  --tone: #7530c5;
+}
+
+[data-theme="light"] .blue {
+  --tone: #275d9f;
+}
+
+[data-theme="light"] .red {
+  --tone: #bb2949;
+}
+
+[data-theme="light"] .green {
+  --tone: #16734b;
+}
+
+[data-theme="light"] :is(.profile-hero, .profile-identity, .contact-heading) {
+  background: linear-gradient(115deg, #fff, #eee5fa);
+  border-color: var(--line);
+}
+
+[data-theme="light"] :is(
+  .team-filter:not(.selected), .security-action, .profile-button:not(.primary),
+  .profile-field input, .dashboard-name-field input, .contact-form input,
+  .contact-form textarea, .dashboard-dropzone, .dashboard-data-preview,
+  .dashboard-selected-file, .dialog-info, .dialog-cancel, .dashboard-cancel,
+  .detail-button, .bi-toolbar, .bi-tools, .report-tabs, .visual-types button, .field-well
+) {
+  background: var(--bg);
+  color: var(--text);
+  border-color: var(--line);
+}
+
+[data-theme="light"] :is(
+  .button-outline, .team-enter, .dashboard-file-picker, .profile-tags a,
+  .draft-badge, .goal-icon, .empty-symbol
+) {
+  background: var(--theme-tint);
+  color: var(--purple);
+  border-color: #b49aca;
+}
+
+[data-theme="light"] :is(
+  .dashboard-file-picker:hover, .dashboard-dropzone.is-dragging,
+  .profile-button:not(.primary):hover, .dialog-close:hover, .dialog-cancel:hover,
+  .dashboard-cancel:hover, .create-dashboard-close:hover
+) {
+  background: var(--theme-tint);
+  color: var(--text);
+}
+
+[data-theme="light"] .profile-button.primary {
+  color: #fff;
+}
+
+/* Textos secundários usam o mesmo contraste da Home clara. */
+[data-theme="light"] :is(
+  .section-description, .empty-card > p, .summary-card h2, .goals-empty p,
+  .goal-source, .goal-progress p, .team-heading > p:last-child,
+  .team-list-heading p, .team-description, .team-members, .team-more,
+  .team-breadcrumb, .team-section-nav a:not(.selected), .panel-heading p,
+  .team-empty p, .member-role, .team-summary-list dt, .summary-note,
+  .team-summary-list dd.summary-pending, .profile-hero .eyebrow,
+  .profile-hero p:not(.eyebrow), .identity-copy p, .profile-motto,
+  .detail-row dt, .profile-note, .security-action small, .profile-demo,
+  .profile-field label, .create-dashboard-description, .dashboard-upload-divider,
+  .dashboard-file-formats, .dashboard-data-preview, .dialog-heading p,
+  .dialog-description, .dialog-info p, .data-fields, .account-panel .session-feedback
+) {
+  color: var(--muted);
+}
+
+[data-theme="light"] :is(
+  .summary-card.completed strong, .team-empty h3, .team-summary-list dd,
+  .dialog-close, .create-dashboard-close
+) {
+  color: var(--text);
+}
+
+[data-theme="light"] :is(
+  .section-label, .busca-icone, .goals-empty > .icon, .text-action,
+  .goal-source span, .panel-heading > .icon, .profile-panel h2 .icon,
+  .participation-card .icon, .security-action .icon, .repository,
+  .dashboard-remove-file, .detail-heading .eyebrow, .dialog-info > .icon
+) {
+  color: var(--purple);
+}
+
+[data-theme="light"] .dashboard-file-error {
+  color: #b32142;
+}
+
+[data-theme="light"] .profile-feedback {
+  color: #16734b;
+}
+
+[data-theme="light"] :is(
+  .team-filters, .team-section-nav, .team-summary-list > div,
+  .profile-panel dl, .dialog-heading, .month-bars
+) {
+  border-color: var(--line);
+}
+
+[data-theme="light"] :is(.placeholder-line, .service-track, .window-lines i) {
+  background: #ddd5eb;
+}
+
+[data-theme="light"] .mini-window {
+  background: #f0eafa;
+  border-color: #baa9d2;
+}
+
+[data-theme="light"] .window-dots {
+  background: #e2d7f0;
+  border-color: #baa9d2;
+}
+
+[data-theme="light"] .empty-illustration .mini-window {
+  background: #e8d4fa;
+  border-color: var(--purple);
+}
+
+[data-theme="light"] .empty-illustration .window-lines i {
+  background: #c19de2;
+}
+
+/* Mantém a conta legível junto do controle de tema em telas estreitas. */
+@media (max-width: 650px) {
+  .topbar .account-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px;
+    gap: 8px;
+  }
+
+  .topbar .account {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .topbar .account-copy {
+    min-width: 0;
+  }
+
+  .topbar .account > .icon {
+    margin-left: 0;
+    width: 16px;
+  }
+
+  .topbar .theme-button {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}

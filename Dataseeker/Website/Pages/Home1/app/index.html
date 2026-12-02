@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Organize dados, acompanhe projetos e transforme informações em decisões com o DataSeeker.">
+    <title>
+      DataSeeker | Tela Inicial
+    </title>
+    <link rel="icon" href="../assets/logopreta.png" type="image/png">
+    <script src="/app/views/components/tema.js">
+    </script>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="/static/tema.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+          <path d="M4 12h16m-6-6 6 6-6 6"/>
+        </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+          <circle cx="12" cy="7" r="4"/>
+          <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+        </symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24">
+          <path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/>
+        </symbol>
+        <symbol id="i-data" viewBox="0 0 24 24">
+          <ellipse cx="12" cy="5" rx="8" ry="3"/>
+          <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>
+        </symbol>
+        <symbol id="i-bars" viewBox="0 0 24 24">
+          <path d="M4 20v-6m8 6V5m8 15V3" stroke-width="4"/>
+        </symbol>
+        <symbol id="i-team" viewBox="0 0 24 24">
+          <circle cx="12" cy="7" r="3"/>
+          <path d="M6 21v-3a6 6 0 0 1 12 0v3M4 7a3 3 0 0 0 0 6m16-6a3 3 0 0 1 0 6M2 21v-3m20 3v-3"/>
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip-link" href="#conteudo">
+      Pular para o conteúdo
+    </a>
+    <header class="site-header" id="inicio">
+      <div class="container header-inner">
+        <a class="brand" href="#inicio" aria-label="DataSeeker — início">
+          <img src="../assets/logobranca.png" alt="" width="44" height="48">
+          <span>
+            DataSeeker
+          </span>
+        </a>
+        <div class="header-actions">
+          <button class="theme-button" type="button" data-theme-toggle aria-label="Ativar tema claro" aria-pressed="false">
+            <svg class="icon">
+              <use href="#i-moon"/>
+            </svg>
+          </button>
+          <a class="button button-small" href="../../Login/app/index.html">
+            <svg class="icon">
+              <use href="#i-user"/>
+            </svg>
+            Entrar
+          </a>
+        </div>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="hero container" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            Dados. Projetos. Resultados.
+          </p>
+          <h1 id="hero-title">
+            Transforme dados
+            <br>
+            em
+            <span>
+              decisões reais
+            </span>
+          </h1>
+          <p class="hero-description">
+            O DataSeeker reúne dashboards, metas e equipes para transformar informações em decisões, de forma simples e eficiente.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="../../Cadastro/app/index.html">
+              Começar agora
+              <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="dashboard-preview">
+          <img
+            src="/assets/dashboard-captura-home.png"
+            alt="Captura da tela real do DataSeeker: central de dashboards com menu lateral, busca e opção de criar um dashboard."
+            width="1351"
+            height="649"
+            fetchpriority="high"
+          >
+        </div>
+      </section>
+      <section class="about content-section container" id="sobre" aria-labelledby="sobre-title">
+        <p class="eyebrow">
+          Sobre
+        </p>
+        <h2 id="sobre-title">
+          Mais organização. Mais resultados.
+        </h2>
+        <p class="section-description">
+          O DataSeeker aproxima dados e pessoas. Reúna seus dashboards, acompanhe metas e mantenha sua equipe conectada em um único ambiente.
+        </p>
+      </section>
+      <section class="content-section container" id="funcionalidades" aria-labelledby="funcionalidades-title">
+        <p class="eyebrow">
+          Funcionalidades
+        </p>
+        <h2 id="funcionalidades-title">
+          Tudo para acompanhar seus resultados.
+        </h2>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-icon">
+              <svg class="icon">
+                <use href="#i-data"/>
+              </svg>
+            </div>
+            <div>
+              <h3>
+                Organize seus dados
+              </h3>
+              <p>
+                Reúna dashboards, equipes e metas em um só lugar.
+              </p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">
+              <svg class="icon">
+                <use href="#i-bars"/>
+              </svg>
+            </div>
+            <div>
+              <h3>
+                Acompanhe o progresso
+              </h3>
+              <p>
+                Visualize resultados com gráficos claros e objetivos.
+              </p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">
+              <svg class="icon">
+                <use href="#i-team"/>
+              </svg>
+            </div>
+            <div>
+              <h3>
+                Conecte sua equipe
+              </h3>
+              <p>
+                Compartilhe o acompanhamento dos resultados com sua equipe.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="how-it-works content-section container" id="como-funciona" aria-labelledby="como-funciona-title">
+        <p class="eyebrow">
+          Como funciona
+        </p>
+        <h2 id="como-funciona-title">
+          Dos dados às decisões.
+        </h2>
+        <p class="section-description">
+          Acesse seus relatórios nos dashboards, acompanhe os indicadores nas metas e compartilhe os resultados com a equipe.
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="#inicio" class="brand footer-brand">
+          <img src="../assets/logobranca.png" alt="" width="40" height="48">
+          <span>
+            DataSeeker
+            <small>
+              Transformando dados em conhecimento.
+            </small>
+          </span>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

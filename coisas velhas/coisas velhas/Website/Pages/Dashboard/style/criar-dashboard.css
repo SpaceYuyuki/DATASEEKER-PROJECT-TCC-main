@@ -1,0 +1,345 @@
+/* Pop-up de criação — referência de 01/10/2026. */
+.create-dashboard-dialog {
+  width:min(664px,calc(100% - 32px));
+  max-width:none;
+  max-height:calc(100dvh - 40px);
+  margin:auto;
+  padding:0;
+  overflow:auto;
+  border:1px solid #8d35ff;
+  border-radius:26px;
+  background:radial-gradient(ellipse at 100% 100%,#23104088,transparent 50%),linear-gradient(135deg,#101325,#0c1220 65%);
+  color:var(--text);
+  box-shadow:0 26px 90px #0009,inset 0 1px 12px #54218d20;
+  scrollbar-width:thin;
+  scrollbar-color:#655086 #101325;
+}
+
+.create-dashboard-dialog::backdrop {
+  background:#03061099;
+  backdrop-filter:blur(2px);
+}
+
+body:has(.create-dashboard-dialog[open]) {
+  overflow:hidden;
+}
+
+.create-dashboard-content {
+  position:relative;
+  padding:36px 42px 30px;
+}
+
+.create-dashboard-close {
+  position:absolute;
+  top:26px;
+  right:24px;
+  width:40px;
+  height:40px;
+  display:grid;
+  place-items:center;
+  border:0;
+  border-radius:8px;
+  background:transparent;
+  color:#c0cce4;
+  cursor:pointer;
+}
+
+.create-dashboard-close:hover {
+  background:#a26afa20;
+  color:#fff;
+}
+
+.create-dashboard-dialog h2 {
+  padding-right:34px;
+  font-size:34px;
+  font-weight:700;
+  letter-spacing:-.8px;
+  line-height:1.2;
+}
+
+.create-dashboard-description {
+  margin-top:8px;
+  color:#c0cde7;
+  font-size:16px;
+  line-height:1.55;
+}
+
+.dashboard-name-field {
+  margin-top:28px;
+}
+
+.dashboard-name-field label,
+.dashboard-field-label {
+  display:block;
+  margin-bottom:10px;
+  font-size:16px;
+  font-weight:600;
+}
+
+.dashboard-name-field input {
+  width:100%;
+  min-height:54px;
+  padding:14px 17px;
+  border:1px solid #465475;
+  border-radius:11px;
+  background:linear-gradient(110deg,#131b31,#11162a);
+  color:var(--text);
+  font-size:15px;
+}
+
+.dashboard-name-field input::placeholder {
+  color:#a5b3d0;
+  opacity:1;
+}
+
+.dashboard-source-field {
+  margin-top:24px;
+}
+
+.dashboard-dropzone {
+  padding:28px 20px 22px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  border:1px dashed #9148fa;
+  border-radius:12px;
+  background:radial-gradient(ellipse at center,#29154233,transparent 75%),#11132977;
+  text-align:center;
+}
+
+.dashboard-dropzone.is-dragging {
+  background:#35204b;
+  border-color:#e0b0ff;
+}
+
+.upload-illustration {
+  width:53px;
+  height:60px;
+  margin-bottom:16px;
+  stroke:#b879ff;
+  stroke-width:3;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.dashboard-drop-title {
+  font-size:18px;
+  font-weight:600;
+}
+
+.dashboard-upload-divider {
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin:10px 0;
+  font-size:14px;
+  color:#b7c3df;
+}
+
+.dashboard-upload-divider::before,
+.dashboard-upload-divider::after {
+  content:'';
+  width:52px;
+  height:1px;
+  background:#39425d;
+}
+
+.dashboard-file-picker {
+  position:relative;
+  display:grid;
+  place-items:center;
+  max-width:100%;
+  min-height:48px;
+  padding:12px 30px;
+  border:1px solid #b15cff;
+  border-radius:9px;
+  background:linear-gradient(110deg,#21172e77,#151426);
+  color:#c76eff;
+  font-size:15px;
+  font-weight:500;
+  cursor:pointer;
+}
+
+.dashboard-file-picker:hover {
+  background:#322047;
+}
+
+.dashboard-file-picker:focus-within {
+  outline:3px solid #b789ff;
+  outline-offset:4px;
+}
+
+.dashboard-file-input {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  opacity:0;
+  cursor:pointer;
+}
+
+.dashboard-file-formats {
+  margin-top:12px;
+  color:#bec8e1;
+  font-size:13px;
+  line-height:1.5;
+}
+
+.dashboard-data-preview {
+  margin-top:18px;
+  display:flex;
+  align-items:center;
+  gap:18px;
+  padding:20px 23px;
+  min-height:74px;
+  border:1px dashed #354362;
+  border-radius:12px;
+  background:linear-gradient(110deg,#131c2a88,#17182b66);
+  color:#a3b4d1;
+  font-size:13px;
+  line-height:1.5;
+}
+
+.dashboard-data-preview .icon {
+  width:28px;
+  height:30px;
+  color:#8194bb;
+}
+
+.create-dashboard-actions {
+  margin-top:28px;
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+}
+
+.dashboard-cancel {
+  min-height:54px;
+  padding:13px 36px;
+  border:1px solid #54637f;
+  border-radius:10px;
+  background:transparent;
+  color:#fff;
+  font-size:15px;
+  font-weight:500;
+  cursor:pointer;
+}
+
+.dashboard-cancel:hover {
+  background:#ffffff09;
+}
+
+[data-open-dashboard-dialog]:not(:disabled) {
+  cursor:pointer;
+}
+
+.dashboard-selected-file {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  margin-top:14px;
+  padding:14px;
+  border:1px solid #52406d;
+  border-radius:9px;
+  background:#21182f;
+}
+
+.dashboard-selected-file[hidden],
+.dashboard-file-error[hidden] {
+  display:none;
+}
+
+.dashboard-selected-file>div {
+  min-width:0;
+}
+
+.dashboard-selected-label {
+  display:block;
+  margin-bottom:5px;
+  font-size:12px;
+  color:var(--muted);
+}
+
+#dashboard-file-name {
+  display:block;
+  overflow-wrap:anywhere;
+  font-size:14px;
+  font-weight:500;
+}
+
+.dashboard-remove-file {
+  padding:8px;
+  border:0;
+  background:none;
+  color:#d1a0ff;
+  text-decoration:underline;
+  cursor:pointer;
+}
+
+.dashboard-file-error {
+  margin-top:12px;
+  color:#ffb2bd;
+  font-size:14px;
+  line-height:1.5;
+}
+
+@media(max-width:600px) {
+  .create-dashboard-dialog {
+    width:calc(100% - 24px);
+    max-height:calc(100dvh - 24px);
+    border-radius:18px;
+  }
+
+  .create-dashboard-content {
+    padding:28px 20px 22px;
+  }
+
+  .create-dashboard-close {
+    top:16px;
+    right:10px;
+  }
+
+  .create-dashboard-dialog h2 {
+    font-size:26px;
+  }
+
+  .create-dashboard-description {
+    font-size:14px;
+  }
+
+  .dashboard-name-field label,
+  .dashboard-field-label {
+    font-size:14px;
+  }
+
+  .dashboard-dropzone {
+    padding:24px 12px 20px;
+  }
+
+  .dashboard-drop-title {
+    font-size:16px;
+  }
+
+  .dashboard-file-picker {
+    padding-inline:16px;
+    font-size:13px;
+  }
+
+  .dashboard-data-preview {
+    padding:16px;
+    gap:12px;
+  }
+
+  .create-dashboard-actions {
+    gap:12px;
+    flex-wrap:wrap;
+  }
+
+  .create-dashboard-actions>button {
+    flex:1 1 auto;
+    min-height:48px;
+    padding:12px 16px;
+    font-size:13px;
+  }
+}

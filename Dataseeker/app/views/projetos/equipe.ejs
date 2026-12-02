@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="/app/views/components/tema.js">
+    </script>
+    <meta name="description" content="Visualize suas equipes e acesse seus espaços colaborativos.">
+    <title>
+      DataSeeker | Equipe
+    </title>
+    <link rel="icon" href="../../../assets/logobranca.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../static/dashboard.css">
+    <link rel="stylesheet" href="../../../static/equipe.css">
+    <link rel="stylesheet" href="/static/auth.css">
+    <link rel="stylesheet" href="/static/buscar-dashboards.css">
+    <link rel="stylesheet" href="/static/tema.css">
+  </head>
+  <body class="team-page">
+    <a class="skip-link" href="#conteudo">
+      Pular para o conteúdo
+    </a>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="i-grid" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        </symbol>
+        <symbol id="i-target" viewBox="0 0 24 24">
+          <path d="M20 10a9 9 0 1 1-6-7M15 8a5 5 0 1 0 2 5M12 12l8-8m-4 0h4v4"/>
+        </symbol>
+        <symbol id="i-folder" viewBox="0 0 24 24">
+          <path d="M3 20V5h7l3 3h8v12Z"/>
+        </symbol>
+        <symbol id="i-data" viewBox="0 0 24 24">
+          <ellipse cx="12" cy="5" rx="8" ry="3"/>
+          <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0M4 8.5c0 4 16 4 16 0"/>
+        </symbol>
+        <symbol id="i-team" viewBox="0 0 24 24">
+          <circle cx="8" cy="6" r="3"/>
+          <circle cx="18" cy="7" r="2.5"/>
+          <path d="M2 21v-5a6 6 0 0 1 12 0v5m3-8a5 5 0 0 1 5 5v3"/>
+        </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+          <circle cx="12" cy="6" r="4"/>
+          <path d="M4 21v-2a8 8 0 0 1 16 0v2Z"/>
+        </symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24">
+          <path d="M21 11a9 9 0 0 1-12 9l-6 2 2-6a9 9 0 1 1 16-5Z"/>
+          <path d="M8 11h.01M12 11h.01M16 11h.01" stroke-width="3"/>
+        </symbol>
+        <symbol id="i-book" viewBox="0 0 24 24">
+          <path d="M12 5v16M12 5C8 2 4 3 2 4v16c3-1 7-1 10 1 3-2 7-2 10-1V4c-2-1-6-2-10 1Z"/>
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24">
+          <circle cx="10" cy="10" r="7"/>
+          <path d="m15 15 6 6"/>
+        </symbol>
+        <symbol id="i-down" viewBox="0 0 24 24">
+          <path d="m6 9 6 6 6-6"/>
+        </symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24">
+          <path d="M12 3v18M3 12h18"/>
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+          <path d="M4 12h16m-6-6 6 6-6 6"/>
+        </symbol>
+        <symbol id="i-warning" viewBox="0 0 24 24">
+          <path d="m12 3 10 18H2Z"/>
+          <path d="M12 9v5m0 3v.1"/>
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+          <path d="m6 12 4 4 8-9"/>
+        </symbol>
+        <symbol id="i-info" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 11v6m0-10v.1"/>
+        </symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24">
+          <path d="M12 3a9 9 0 1 1-7 3M12 3v8M12 3l4 2"/>
+        </symbol>
+        <symbol id="i-bars" viewBox="0 0 24 24">
+          <rect x="3" y="13" width="4" height="8" rx="1"/>
+          <rect x="10" y="8" width="4" height="13" rx="1"/>
+          <rect x="17" y="3" width="4" height="18" rx="1"/>
+        </symbol>
+        <symbol id="i-money" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M15 8h-4a3 3 0 0 0 0 6h2a2 2 0 0 0 0-4h-2M12 5v14"/>
+        </symbol>
+        <symbol id="i-edit" viewBox="0 0 24 24">
+          <path d="m4 16-1 5 5-1L21 7l-4-4ZM14 6l4 4"/>
+        </symbol>
+        <symbol id="i-trash" viewBox="0 0 24 24">
+          <path d="M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7"/>
+        </symbol>
+        <symbol id="i-more" viewBox="0 0 24 24">
+          <circle cx="4" cy="12" r="1"/>
+          <circle cx="12" cy="12" r="1"/>
+          <circle cx="20" cy="12" r="1"/>
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24">
+          <path d="m9 3 6 0-1 6 4 4v2H6v-2l4-4ZM12 15v7"/>
+        </symbol>
+        <symbol id="i-gear" viewBox="0 0 24 24">
+          <path d="m9 3 1-2h4l1 2 3 2 2 .5 2 3-1 2v3l1 2-2 3-2 .5-3 2-1 2h-4l-1-2-3-2-2-.5-2-3 1-2v-3l-1-2 2-3L6 5Z"/>
+          <circle cx="12" cy="12" r="3"/>
+        </symbol>
+        <symbol id="i-megaphone" viewBox="0 0 24 24">
+          <path d="M3 9h5l12-5v16L8 15H3ZM8 9v6m-3 0 2 6h4l-2-6M23 9v6"/>
+        </symbol>
+        <symbol id="i-code" viewBox="0 0 24 24">
+          <path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/>
+        </symbol>
+      </defs>
+    </svg>
+    <div class="app-shell">
+      <%- include('../partials/menu-lateral', { pagina: 'equipe' }) %>
+      <div class="workspace">
+        <%- include('../partials/cabecalho', { busca: 'equipes' }) %>
+        <main id="conteudo" class="team-content">
+          <header class="team-heading">
+            <p class="eyebrow section-label">
+              Equipes
+            </p>
+            <h1>
+              Suas equipes
+            </h1>
+            <p>
+              Escolha uma equipe para acessar seu espaço colaborativo.
+            </p>
+          </header>
+          <div class="team-filters" role="group" aria-label="Visualizações de equipes — demonstração">
+            <button class="team-filter selected" type="button" disabled aria-pressed="true">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-pin"/>
+              </svg>
+              Fixadas
+            </button>
+            <button class="team-filter" type="button" disabled aria-pressed="false">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-clock"/>
+              </svg>
+              Recentes
+            </button>
+            <button class="team-filter" type="button" disabled aria-pressed="false">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-grid"/>
+              </svg>
+              Todas
+            </button>
+          </div>
+          <section class="team-list" aria-labelledby="teams-title">
+            <div class="team-list-heading">
+              <h2 id="teams-title">
+                Equipes disponíveis
+              </h2>
+              <p>
+                Acesse as equipes que você faz parte e colabore com seu time.
+              </p>
+            </div>
+            <!-- Equipes, contagens e iniciais ilustrativas; substituir por dados autorizados na integração. -->
+            <div class="teams-grid">
+              <article class="team-card purple" aria-labelledby="team-0-title">
+                <div class="team-card-top">
+                  <span class="team-symbol">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#i-bars"/>
+                    </svg>
+                  </span>
+                  <button class="team-more" type="button" disabled aria-label="Mais opções: Análise de Dados">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#i-more"/>
+                    </svg>
+                  </button>
+                </div>
+                <h3 id="team-0-title">
+                  Análise de Dados
+                </h3>
+                <p class="team-description">
+                  Exploração e análise de dados para suportar decisões estratégicas.
+                </p>
+                <div class="team-card-footer">
+                  <div class="team-members">
+                    <div class="member-avatars" aria-hidden="true">
+                      <span class="member-avatar member-0">
+                        K
+                      </span>
+                      <span class="member-avatar member-1">
+                        JP
+                      </span>
+                      <span class="member-avatar member-2">
+                        LC
+                      </span>
+                      <span class="member-avatar member-3">
+                        AM
+                      </span>
+                    </div>
+                    <span>
+                      5 membros
+                    </span>
+                  </div>
+                  <a class="team-enter" href="/app/views/projetos/equipe-detalhes.html" aria-label="Entrar na equipe Análise de Dados">
+                    Entrar
+                    <svg class="icon" aria-hidden="true">
+                      <use href="#i-arrow"/>
+                    </svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="/app/views/components/auth-api.js" defer>
+    </script>
+    <script src="/app/views/components/sessao.js" defer>
+    </script>
+<script src="/app/views/components/buscar-dashboards.js" defer>
+</script>
+  </body>
+</html>
